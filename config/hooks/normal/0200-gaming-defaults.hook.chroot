@@ -1,0 +1,7 @@
+#!/bin/sh
+set -eu
+install -d /etc/sysctl.d
+cat > /etc/sysctl.d/90-trixie-gaming.conf <<'EOF'
+# Conservative desktop responsiveness defaults
+vm.swappiness=10
+EOF
